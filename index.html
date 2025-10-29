@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pindorama - História e Cultura Afro-brasileira e Indígena</title>
+    <meta name="description" content="Site dedicado à preservação e valorização da história e cultura afro-brasileira e indígena, com foco na proteção territorial indígena.">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Merriweather:wght@300;400;700&family=Open+Sans:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <nav class="navbar">
+            <div class="nav-container">
+                <div class="logo">
+                    <img src="images/logo_pindorama.png" alt="Pindorama Logo" class="logo-img">
+                </div>
+                <ul class="nav-menu">
+                    <li class="nav-item">
+                        <a href="#home" class="nav-link">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#historia-cultura" class="nav-link">História e Cultura</a>
+                    </li>
+                    <li class="nav-item dropdown">
+                        <a href="#recursos" class="nav-link dropdown-toggle">Recursos</a>
+                        <ul class="dropdown-menu">
+                            <li><a href="#ativistas" class="dropdown-link">Ativistas</a></li>
+                            <li><a href="#documentarios" class="dropdown-link">Documentários</a></li>
+                            <li><a href="#mapas" class="dropdown-link">Mapas</a></li>
+                            <li><a href="#galeria" class="dropdown-link">Galeria</a></li>
+                            <li><a href="#noticias" class="dropdown-link">Notícias</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#apoie" class="nav-link">Apoie</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#contato" class="nav-link">Contato</a>
+                    </li>
+                </ul>
+                <div class="hamburger">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Main Content -->
+    <main>
+        <!-- Hero Section com Carrossel -->
+        <section id="home" class="hero">
+            <div class="carousel-container">
+                <div class="carousel">
+                    <div class="carousel-slide active">
+                        <img src="images/povos_indigenas.jpg" alt="Povos Indígenas do Brasil">
+                        <div class="carousel-content">
+                            <h1>Nossa História Começa Antes de 1500</h1>
+                            <p>Conheça a rica cultura dos povos originários do Brasil</p>
+                        </div>
+                    </div>
+                    <div class="carousel-slide">
+                        <img src="images/territorio_indigena.jpg" alt="Proteção Territorial Indígena">
+                        <div class="carousel-content">
+                            <h1>Proteção Territorial Indígena</h1>
+                            <p>A luta pela preservação dos territórios ancestrais</p>
+                        </div>
+                    </div>
+                    <div class="carousel-slide">
+                        <img src="images/cultura_afro.jpg" alt="Cultura Afro-brasileira">
+                        <div class="carousel-content">
+                            <h1>Herança Afro-brasileira</h1>
+                            <p>A contribuição africana na formação do Brasil</p>
+                        </div>
+                    </div>
+                </div>
+                <button class="carousel-btn prev" onclick="changeSlide(-1)">&#10094;</button>
+                <button class="carousel-btn next" onclick="changeSlide(1)">&#10095;</button>
+                <div class="carousel-indicators">
+                    <span class="indicator active" onclick="currentSlide(1)"></span>
+                    <span class="indicator" onclick="currentSlide(2)"></span>
+                    <span class="indicator" onclick="currentSlide(3)"></span>
+                </div>
+            </div>
+        </section>
+
+        <!-- História e Cultura -->
+        <section id="historia-cultura" class="section">
+            <div class="container">
+                <h2>História e Cultura dos Povos</h2>
+                <div class="timeline-container">
+                    <div class="timeline-content">
+                        <p>A história dos povos originários do Brasil e dos africanos que aqui chegaram é uma narrativa de resistência, sabedoria ancestral e contribuições fundamentais para a formação da sociedade brasileira. Desde tempos imemoriais, essas culturas desenvolveram sistemas complexos de organização social, conhecimentos sobre a natureza e práticas espirituais que permanecem vivas até hoje.</p>
+                    </div>
+                    <div class="timeline">
+                        <div class="timeline-item">
+                            <div class="timeline-dot"></div>
+                            <div class="timeline-content-item">
+                                <h3>Antes de 1500</h3>
+                                <p>Povos indígenas desenvolvem civilizações complexas</p>
+                            </div>
+                        </div>
+                        <div class="timeline-item">
+                            <div class="timeline-dot"></div>
+                            <div class="timeline-content-item">
+                                <h3>Século XVI</h3>
+                                <p>Chegada dos africanos e início da resistência</p>
+                            </div>
+                        </div>
+                        <div class="timeline-item">
+                            <div class="timeline-dot"></div>
+                            <div class="timeline-content-item">
+                                <h3>Quilombos</h3>
+                                <p>Formação de comunidades de resistência</p>
+                            </div>
+                        </div>
+                        <div class="timeline-item">
+                            <div class="timeline-dot"></div>
+                            <div class="timeline-content-item">
+                                <h3>Século XX</h3>
+                                <p>Movimentos de reconhecimento e direitos</p>
+                            </div>
+                        </div>
+                        <div class="timeline-item">
+                            <div class="timeline-dot"></div>
+                            <div class="timeline-content-item">
+                                <h3>Atualmente</h3>
+                                <p>Luta pela preservação cultural e territorial</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Recursos -->
+        <section id="recursos" class="section bg-light">
+            <div class="container">
+                <h2>Recursos</h2>
+                <div class="recursos-grid">
+                    <div class="recurso-card" id="ativistas">
+                        <h3>Ativistas</h3>
+                        <p>Conheça lideranças indígenas e afro-brasileiras que lutam pelos direitos de seus povos e pela preservação cultural.</p>
+                    </div>
+                    <div class="recurso-card" id="documentarios">
+                        <h3>Documentários</h3>
+                        <p>Seleção de filmes e documentários que abordam a história e cultura dos povos indígenas e afro-brasileiros.</p>
+                    </div>
+                    <div class="recurso-card" id="mapas">
+                        <h3>Mapas</h3>
+                        <p>Visualize a distribuição territorial dos povos indígenas e comunidades quilombolas no Brasil.</p>
+                        <img src="images/distribuicao_indigena.png" alt="Distribuição dos Povos Indígenas" class="recurso-img">
+                    </div>
+                    <div class="recurso-card" id="galeria">
+                        <h3>Galeria</h3>
+                        <p>Imagens que retratam a riqueza cultural e a diversidade dos povos indígenas e afro-brasileiros.</p>
+                        <div class="galeria-preview">
+                            <img src="images/heranca_africana.jpg" alt="Herança Africana" class="galeria-img">
+                        </div>
+                    </div>
+                    <div class="recurso-card" id="noticias">
+                        <h3>Notícias</h3>
+                        <p>Acompanhe as últimas notícias sobre direitos territoriais, políticas públicas e movimentos sociais.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Apoie -->
+        <section id="apoie" class="section">
+            <div class="container">
+                <h2>Apoie a Causa</h2>
+                <div class="apoie-content">
+                    <p>A luta pela preservação cultural e proteção territorial precisa do apoio de toda a sociedade. Saiba como contribuir com organizações e movimentos que trabalham pela valorização da cultura indígena e afro-brasileira.</p>
+                    <div class="apoie-actions">
+                        <button class="btn-primary">Fazer Doação</button>
+                        <button class="btn-secondary">Ser Voluntário</button>
+                        <button class="btn-secondary">Compartilhar</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contato -->
+        <section id="contato" class="section bg-light">
+            <div class="container">
+                <h2>Contato</h2>
+                <div class="contato-content">
+                    <p>Entre em contato conosco para mais informações, parcerias ou para contribuir com conteúdo para o site.</p>
+                    <form class="contato-form">
+                        <div class="form-group">
+                            <label for="nome">Nome:</label>
+                            <input type="text" id="nome" name="nome" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email:</label>
+                            <input type="email" id="email" name="email" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="mensagem">Mensagem:</label>
+                            <textarea id="mensagem" name="mensagem" rows="5" required></textarea>
+                        </div>
+                        <button type="submit" class="btn-primary">Enviar Mensagem</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Pindorama</h3>
+                    <p>Preservando a história e cultura afro-brasileira e indígena</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Links Úteis</h4>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#historia-cultura">História e Cultura</a></li>
+                        <li><a href="#recursos">Recursos</a></li>
+                        <li><a href="#apoie">Apoie</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Recursos</h4>
+                    <ul>
+                        <li><a href="#ativistas">Ativistas</a></li>
+                        <li><a href="#documentarios">Documentários</a></li>
+                        <li><a href="#mapas">Mapas</a></li>
+                        <li><a href="#galeria">Galeria</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Contato</h4>
+                    <p>Email: contato@pindorama.org.br</p>
+                    <p>Telefone: (11) 9999-9999</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Pindorama. Todos os direitos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
