@@ -1,0 +1,35 @@
+/* Paleta de Cores - Site Pindorama */
+:root {
+  /* Cores principais baseadas no logo */
+  --cor-primaria: #8B4513; /* Marrom escuro */
+  --cor-secundaria: #D2691E; /* Laranja terroso */
+  --cor-terciaria: #CD853F; /* Bege dourado */
+  --cor-quaternaria: #F4A460; /* Areia clara */
+  
+  /* Cores de apoio */
+  --cor-texto-escuro: #2F1B14; /* Marrom muito escuro para texto */
+  --cor-texto-claro: #F5F5DC; /* Bege muito claro */
+  --cor-fundo-claro: #FFF8DC; /* Cornsilk - fundo suave */
+  --cor-fundo-medio: #DEB887; /* Burlywood */
+  
+  /* Cores de destaque */
+  --cor-destaque: #B22222; /* Vermelho terroso */
+  --cor-hover: #A0522D; /* Sienna para hover */
+  
+  /* Transparências */
+  --overlay-escuro: rgba(47, 27, 20, 0.8);
+  --overlay-claro: rgba(245, 245, 220, 0.9);
+}
+
+/* Aplicação das cores */
+.cor-primaria { color: var(--cor-primaria); }
+.cor-secundaria { color: var(--cor-secundaria); }
+.cor-terciaria { color: var(--cor-terciaria); }
+.cor-quaternaria { color: var(--cor-quaternaria); }
+
+.bg-primaria { background-color: var(--cor-primaria); }
+.bg-secundaria { background-color: var(--cor-secundaria); }
+.bg-terciaria { background-color: var(--cor-terciaria); }
+.bg-quaternaria { background-color: var(--cor-quaternaria); }
+.bg-fundo-claro { background-color: var(--cor-fundo-claro); }
+.bg-fundo-medio { background-color: var(--cor-fundo-medio); }
